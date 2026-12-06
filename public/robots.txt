@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranav-v-20.github.io/Portfolio/sitemap.xml
