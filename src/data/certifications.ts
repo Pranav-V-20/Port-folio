@@ -56,6 +56,16 @@ export const certifications: Certification[] = [
     image: 'certificates/C3SA.jpg',
     verifyUrl: 'https://thecyberledger.org/verify/TCL-CERT-DF-6E85FF4F8C',
   },
+  {
+    id: 'btf',
+    short: 'BTF',
+    title: 'Certified Blue Team Fundamentals(BTF)',
+    issuer: 'Cyberwarfare Labs',
+    category: 'Defensive Security',
+    skills: ['Blue Teaming', 'Threat Detection', 'Incident Response'],
+    image: 'certificates/BTF.jpg',
+    verifyUrl: 'https://labs.cyberwarfare.live/credential/achievement/6b160b13c931387107c596bc',
+  },
   { 
     id: 'ai-sec', 
     short: 'AI Security', 
